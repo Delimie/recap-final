@@ -1,12 +1,9 @@
 import express from "express"
+import { loginController, registerController } from "../controllers/auth.controllers.js"
 
 const authRouter = express.Router()
 
-authRouter.post("/register", (req, res) => {
-    res.send("มาลงทะเบียนกินข้าวแล้ว")
-})
-authRouter.post("/login", (req, res) => {
-    res.send("หิวข้าวแล้ว แบบล็อคอิน")
-})
+authRouter.post("/register", registerController)
+authRouter.post("/login", loginController)
 
 export default authRouter

@@ -1,0 +1,17 @@
+@BASE_URL=http://localhost:5000
+
+### get me
+GET {{BASE_URL}}/users/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJBbGxpZSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MjY5OTE4MCwiZXhwIjoxNzcyNzg1NTgwfQ.S_kvtSWxJYqrbka6_KlqRFJqR9fsEFrxVvGoHGS-pyo
+
+
+### edit me
+PUT {{BASE_URL}}/users/me
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwidXNlcm5hbWUiOiJBbGxpZSIsInJvbGUiOiJBRE1JTiIsImlhdCI6MTc3MjY5OTE4MCwiZXhwIjoxNzcyNzg1NTgwfQ.S_kvtSWxJYqrbka6_KlqRFJqR9fsEFrxVvGoHGS-pyo
+
+{
+  "username": "Alliehaha",
+  "password": "1212312121"
+}
